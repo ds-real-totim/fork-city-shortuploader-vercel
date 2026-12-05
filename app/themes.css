@@ -1,0 +1,98 @@
+:root, [data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e0f12;
+  --surface: #16181d;
+  --surface-2: #1e2128;
+  --border: #2a2e37;
+  --text: #f1f2f5;
+  --muted: #989eab;
+  --accent: #7c6cff;
+  --on-accent: #ffffff;
+  --glow: #7c6cff;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #eef0f4;
+  --border: #e1e4ea;
+  --text: #14161b;
+  --muted: #5b6270;
+  --accent: #4f46e5;
+  --on-accent: #ffffff;
+  --glow: #8b83ff;
+  --danger: #c9283e;
+  --success: #0f7a4d;
+}
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #060a18;
+  --surface: #0d142a;
+  --surface-2: #141d3a;
+  --border: #222d52;
+  --text: #e9eeff;
+  --muted: #8e9ac2;
+  --accent: #5b8cff;
+  --on-accent: #04102e;
+  --glow: #3558d6;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
+[data-theme="ocean"] {
+  color-scheme: dark;
+  --bg: #06171d;
+  --surface: #0b232c;
+  --surface-2: #11303b;
+  --border: #1c4351;
+  --text: #e6f7fa;
+  --muted: #8bb3bd;
+  --accent: #22c3d6;
+  --on-accent: #042127;
+  --glow: #0e8ea3;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
+[data-theme="purple"] {
+  color-scheme: dark;
+  --bg: #120b1d;
+  --surface: #1c122d;
+  --surface-2: #27193d;
+  --border: #3a2757;
+  --text: #f3ecff;
+  --muted: #ab9ac6;
+  --accent: #b07cff;
+  --on-accent: #1c0a36;
+  --glow: #7b3fe0;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
+[data-theme="emerald"] {
+  color-scheme: dark;
+  --bg: #07130f;
+  --surface: #0d1f19;
+  --surface-2: #142c23;
+  --border: #1f4133;
+  --text: #e8f8f0;
+  --muted: #8db3a2;
+  --accent: #2fd08c;
+  --on-accent: #032617;
+  --glow: #139a62;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
+[data-theme="sunset"] {
+  color-scheme: dark;
+  --bg: #1a0f10;
+  --surface: #261618;
+  --surface-2: #341e20;
+  --border: #4b2c2d;
+  --text: #fff0ea;
+  --muted: #c7a29a;
+  --accent: #ff8a5b;
+  --on-accent: #2e0e03;
+  --glow: #e0516b;
+  --danger: #ff7b86;
+  --success: #4ade9a;
+}
